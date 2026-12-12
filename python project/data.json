@@ -1,0 +1,22 @@
+{
+    "courts": {
+        "Court 1": "Arjun",
+        "Court 2": "Rahul",
+        "Court 3": "Sneha"
+    },
+    "waiting_list": [
+        "Priya",
+        "Kiran",
+        "Divya",
+        "Ravi",
+        "Anu",
+        "Varun",
+        "Meena",
+        "Sai",
+        "Teja",
+        "Nisha",
+        "varshitha",
+        "haisin",
+        "deekistha"
+    ]
+}
